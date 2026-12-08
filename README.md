@@ -5,7 +5,7 @@
 東京を拠点に活動する CTO / AI Product Builder です。
 生成 AI を PoC で終わらせず、実際の業務とプロダクトで動くところまで作ることを仕事にしています。
 
-- 🏢 CTO / Director at **WorkWonders**, CTO at **Lifedge**, CTO at **KnowRise**, Founder of **Naralo Plus**
+- 🏢 CTO / Director at **WorkWonders**, CTO at **Lifedge**, CTO at **KnowRise**, CTO室室長 at **Milize**, Founder of **Naralo Plus**
 - 🧭 大手SIer → 香港 FinTech → ブロックチェーン JV → スタートアップ CTO → 生成 AI
 - 🎓 Physics background（重力波実験物理学）turned software engineer
 - 📍 From Nara, based in Tokyo
