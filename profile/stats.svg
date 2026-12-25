@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Yuta Okada&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 41, Total Commits  (last year) : 1425, Total PRs: 315, Total Issues: 107, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 41, Total Commits  (last year) : 1426, Total PRs: 315, Total Issues: 107, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 71.00154107371206;
+        stroke-dashoffset: 70.9993100655173;
       }
     }
   
